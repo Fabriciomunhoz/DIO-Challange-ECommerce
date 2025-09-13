@@ -1,0 +1,72 @@
+# Compiled source
+bin/
+obj/
+out/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+#!**/[Pp]ackages/repositories.config
+
+# Dotnet tools
+.dotnet/
+
+# Logs
+*.log
+*.tlog
+
+# Temporary files
+*.tmp
+*.bak
+*.obj
+*.o
+*.pch
+*.pdb
+*.exe
+*.dll
+*.cache
+*.ilk
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User secrets
+**/secrets.json
+
+# Env files
+.env
+.env.*
+
+# App settings (geral e ambientes)
+appsettings.json
+appsettings.*.json
+
+# Azure
+*.azurePubxml
+*.Publish.xml
+
+# Others
+node_modules/
+wwwroot/dist/
